@@ -37,7 +37,8 @@ It doesn't have to be this complicated. You need to create a global variable cal
 var Module = {
 ...
 }
-``` that will override the native emscripten controls 
+```
+that will override the native emscripten controls 
 https://github.com/deltaphc/raylib-rs/blob/66a26e241aaeed801522ae3949c6d04bebd4c366/docs/index.html#L235
 
 overloading `canvas()` lets you pick a canvas element to render to
